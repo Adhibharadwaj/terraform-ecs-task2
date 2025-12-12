@@ -1,0 +1,28 @@
+# Local .terraform files
+.terraform/
+.terraform.tfstate.lock.info
+
+# Terraform state files
+terraform.tfstate
+terraform.tfstate.backup
+
+# Terraform plan files
+*.tfplan
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Sensitive variable files (if any)
+*.tfvars
+!terraform.tfvars   # allow only this one
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python / Node (in case app folder grows)
+__pycache__/
+node_modules/
